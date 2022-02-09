@@ -18,4 +18,4 @@ Blockly4RPA has a large number of blocks. They are divided into the following ca
 * [Basic Functions](https://github.com/msf4-0/Blockly4RPA/wiki/Basic-Functions)
 * [Pro Functions](https://github.com/msf4-0/Blockly4RPA/wiki/Pro-Functions)
 * [Helper Functions](https://github.com/msf4-0/Blockly4RPA/wiki/Helper-Functions)
-* [Connector]  
+* [Connector](https://github.com/msf4-0/Blockly4RPA/wiki/Connector)  
