@@ -30,13 +30,12 @@ Identifier_ can be [DOM](https://tagui.readthedocs.io/en/latest/main_concepts.ht
 ## Web Input  
 Types a text into a web input location. the text can be associated with keyboard keys to perform a certain before or after you enter the text. For example, you can use [clear] to clear the field and [enter] to hit the Enter key.    
 _Example_ 
-> r.type(‘//input[@name="search"’]’,  ‘[clear]John Wick[enter]’)   
+> r.type(‘//input[@name="search"’]’, ‘[clear]John Wick[enter]’)   
 ![type_snip](https://user-images.githubusercontent.com/88389254/152951073-379fc2c0-b60b-44dc-b555-3618c18aa66e.png)   
 
-## r.select(_element_identifier, option_value_) 
-The following block selects a dropdown option in a web input.  
-The _element_identifier_ can be [DOM](https://tagui.readthedocs.io/en/latest/main_concepts.html#dom)(string), [XPath](https://tagui.readthedocs.io/en/latest/main_concepts.html#xpath)(string), [Point](https://tagui.readthedocs.io/en/latest/main_concepts.html#point)(integer)   
-The _option_value_ can be text or point.  
+## Selection Option 
+Selects a dropdown option in a web input. The option can be a text or a value.   
+The element identifier can be [DOM](https://tagui.readthedocs.io/en/latest/main_concepts.html#dom)(string), [XPath](https://tagui.readthedocs.io/en/latest/main_concepts.html#xpath)(string) or point however this Dom and Xpath are advised as they are not relative to any screen size 
 _Example_  
 > r.select('#agent5’, ‘leo’)  
 
