@@ -1,1 +1,21 @@
-# Blockly4RPA Blocks Wiki 
+# Blockly4RPA Block Wiki 
+
+Blockly4RPA has a large number of blocks. They are divided into the following categories:
+* [Logic](https://github.com/google/blockly/wiki/Logic)
+* [Loops](https://github.com/google/blockly/wiki/Loops)
+* Math 
+* [Text](https://github.com/google/blockly/wiki/Text)
+* [Lists](https://github.com/google/blockly/wiki/Lists)
+* [Variables](https://github.com/google/blockly/wiki/Variables)
+* Functions 
+* Set 
+* Dictionary 
+* Keywords
+* Build In
+* Dataframe 
+* File
+* [Core Functions] 
+* [Basic Functions] 
+* [Pro Functions] 
+* [Helper Functions] 
+* [Connector]  
