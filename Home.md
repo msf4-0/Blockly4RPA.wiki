@@ -14,8 +14,8 @@ Blockly4RPA has a large number of blocks. They are divided into the following ca
 * Build In
 * Dataframe 
 * File
-* [Core Functions] 
+* [Core Functions](https://github.com/msf4-0/Blockly4RPA/wiki/Core-Functions)
 * [Basic Functions](https://github.com/msf4-0/Blockly4RPA/wiki/Basic-Functions)
-* [Pro Functions] 
-* [Helper Functions] 
+* [Pro Functions](https://github.com/msf4-0/Blockly4RPA/wiki/Pro-Functions)
+* [Helper Functions](https://github.com/msf4-0/Blockly4RPA/wiki/Helper-Functions)
 * [Connector]  
