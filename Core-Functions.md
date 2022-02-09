@@ -1,23 +1,27 @@
 # Core Functions Blocks 
+These blocks represent the core basic functions for RPA 
 
-## CORE FUNCTIONS
-### r.init(),r.close(),r.pack(),r.update()  
-The following block contains different rpa calling functions, such as:  
-* **init()**: with no parameter, start TagUI  
-* **close()**: close TagUI, Chrome browser, SikuliX  
-* **pack()**: for deploying package without internet  
-* **update()**: for updating package without internet  
+## Initialize 
+initialised RPA in python to start TagUI 
+## Deploy 
+Deploys the package without internet 
 
-![image](https://user-images.githubusercontent.com/88389254/152946546-c7a6af48-ed62-4bf6-85b0-9f7f23c83b37.png)
+## Update 
+Update the package without internet 
 
-### **r.init(_visual_automation = False, chrome_browser = True_)**  
-This following block start tagui in python with different specifications (parameter) is equivalent to init(...)     
+## Close RPA 
+Close TagUI, Chrome browser, SikuliX initialize at the beginning of the programme 
+
+## Initialize browser and Visual automatisation  
+Initialize RPA to open the chrome browser and use visual automation on the current UI shown    
 
 ![image](https://user-images.githubusercontent.com/88389254/152946685-6a204e4a-6fe5-4bbb-86c4-95bc3578e8f2.png)   
 
-### **r.init(_visual_automation/chrome_browser/turbo = False_)**   
-This following block start tagui in python with different specifications (parameter) is equivalent to init(...)   
-_Example_    
-> turbo runs the program at 10x faster than the normal speed   
+## Visual automation  
+Initialized RPA for visual automation for any upfront UI, used to look for any element present in the UI.    
+  
+## Chrome browser 
+Initialized RPA to open the chrome browser, mostly used for web automation.
 
-![image](https://user-images.githubusercontent.com/88389254/152946810-41af3508-be7f-4280-967b-968eecae3279.png)
+## Turbo mode 
+Activate the turbo mode, making the program run 10X faster than the normal human speed. 
