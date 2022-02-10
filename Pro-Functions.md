@@ -4,11 +4,11 @@
 Sends a Telegram notification, for example, to update on automation completion or exception.  
 First, message [@taguibot](https://t.me/taguibot) to authorise it to send messages to your Telegram.  
 The id can be an integer or a string.   
-![image](https://user-images.githubusercontent.com/88389254/152959238-151c57bb-a491-4f84-8d03-282886c79ba2.png)
+![image](https://user-images.githubusercontent.com/88389254/153483552-1f044151-28ae-407c-a4fa-89f9d5b8ba85.png)
 
 ## Keyboard Key 
 Enters keystrokes directly   
-![image](https://user-images.githubusercontent.com/88389254/152957562-243062df-8449-4aaa-a2df-5e17bbee89b6.png)
+![image](https://user-images.githubusercontent.com/88389254/153480820-c422525a-576a-4cac-8838-05b828363a88.png)
 
 ## Mouse move
 Explicitly sends a mouse event at the current mouse position.   
@@ -19,23 +19,18 @@ This following block explicitly waits for some time.
 The default time is 5 second    
 ![wait_snip](https://user-images.githubusercontent.com/88389254/152958438-000f0fba-894c-437e-89a9-e06e943fa1d7.png)
 
-## Create csv & upload website     
-Saves table data to a CSV file, based on the table number on the webpage or its XPath identifier.  
-Uploads file to a website, the element identifier(first input) can only be a CSS.    
-_Example_   
-> r.table(“//table[@name='report']”, ‘report.csv’)  
+## Create CSV & upload website     
+1. Saves table data to a CSV file, based on the table number on the webpage or its XPath identifier.  
+2. Uploads file to a website, the element identifier(first input) can only be a CSS.      
+![image](https://user-images.githubusercontent.com/88389254/153481563-60b631c1-5491-4771-b3ea-b6a6bc23f90d.png)   
 
-![image](https://user-images.githubusercontent.com/88389254/152959439-76dcd5a7-276d-44f6-8423-87b54f0856d0.png)
-
-## Download & unzip & r.frame(_main_frame id or name, sub_frame_)    
-download from URL to file  
-unzip the zip file to the specified location  
-set web frame  
-the filename to save and sub frame(second input) are optional.  
-if destionation file omits, download and unzip into current folder. 
- 
-_Example_  
-> r.download('http://rpachallenge.com/assets/downloadFiles/challenge.xlsx')  
+## Download & unzip & set web frame    
+1. download from URL to file  
+2. unzip the zip file to the specified location  
+3. set web frame   
+the filename to save and subframe(second input) are optional.  
+if destination file omits, download and unzip into the current folder. 
+r.download('http://rpachallenge.com/assets/downloadFiles/challenge.xlsx')  
 
 ![download_snip](https://user-images.githubusercontent.com/88389254/152956249-cffeb62e-c38e-471e-927f-2e42e30af495.png)
 
@@ -45,22 +40,15 @@ Empty input reset to the main page.
 ![popup](https://user-images.githubusercontent.com/88389254/152958914-cb9f6b8c-4b9a-4b58-827a-20763ee9730f.png)
 
 ## Run in cmd prompt & run dom      
-Runs a command in Command Prompt or Terminal and return the output  
-Runs code in the browser dom and saves returned value    
-_statement_to_run_ is javascript code 
- 
-_Example_  
-> r.dom('window.open("https://developer.automationanywhere.com/challenges/AutomationAnywhereLabs-POTrackingLogin.html")')  
-The box allows you to choose which command you want to perform   
-
-![image](https://user-images.githubusercontent.com/88389254/152954047-d7efe0f3-2c2c-4d14-9674-d96b5ca84b74.png)
+OS command: Runs a command in Command Prompt or Terminal and return the output  
+code in Dom: Runs a JS code in the browser dom and saves returned value    
+The box allows you to choose which command you want to perform    
+![image](https://user-images.githubusercontent.com/88389254/153483154-6c10b383-d782-4f49-81a7-ff833eeb9ba8.png)
 
 ## Run Python 
 Runs Sikuli code.   
-the input is a Python code for SikuliX  
-> r.vision('Screen(1).click("d:/tagui/img1.png")')  
-
-![image](https://user-images.githubusercontent.com/88389254/152957244-7689ee33-fef5-43d8-9cf9-84aa2ce660c9.png)
+the input is a Python code for SikuliX     
+![image](https://user-images.githubusercontent.com/88389254/153483768-145b9a40-8678-474f-a604-5f04e59d505d.png)
 
 ## Timeout 
 Changes the auto-wait timeout when waiting for web elements to appear. The default time is 10 seconds.   
